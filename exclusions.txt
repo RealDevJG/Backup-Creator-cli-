@@ -1,0 +1,18 @@
+// NOTE: The comments are just to give you a direction to go in. Delete all comments in this file otherwise the script will not work
+// NOTE: These do not use absolute paths, but paths created via symlinks in config.json's backup_dest (see there are no colons below, usually denoting drives)
+
+// All individual file names below will be excluded from all directories that are inside backup creation symlinks
+node_modules
+TEMP
+temp
+caches
+cache
+Cache
+Caches
+.cache
+.vs
+.vscode
+.idea
+
+// All directories listed have all their children and themselves excluded from backup creation
+C/Program Files

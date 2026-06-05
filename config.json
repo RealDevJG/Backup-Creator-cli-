@@ -1,0 +1,29 @@
+// NOTE: The comments are just to give you a direction to go in. Delete all comments in this file otherwise the script will not work
+{
+    "backup_dest": "C:/Backup-cli/Destination/Symlinks",
+    "zip_dest": "C:/Backup-cli/Destination/Zips",
+    "symlinks": [
+        "C:/Something/on/c/drive",
+        "C:/Something/else/on/c/drive",
+
+        "D:/Something/on/d/drive",
+        "D:/Backup/single/file.txt",
+
+        "G:/Symlink/dirs/backup/all/children"
+    ],
+    "archives": [
+        {
+            "sources": ["C"], // Compresses everything from C drive...
+            "zip_name": "C"   // into a zip called C.
+        },
+        {
+            "sources": [
+                "D/Something/on/d/drive",  // compresses this dir...
+                "D/Backup/single/file.txt" // and this file...
+            ],
+            "zip_name": "D Archived" // into zip called D archived.
+        }
+        // G drive left out of zip creation
+    ],
+    "exclude": [] // legacy, use exclusions.txt instead
+}
